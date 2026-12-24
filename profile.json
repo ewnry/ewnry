@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "login": "ewnry",
+  "seed": "#72521D",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "HALO EVERNYAN!!11",
+    "name": "im ewinnery",
+    "subtitle": "I LOVE HOLY VIBECODE!11!!\nCLAUDE AND GPT ARE POWER",
+    "typing": false,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "brand:python",
+        "label": "Python"
+      },
+      {
+        "icon": "brand:sharp",
+        "label": "C#"
+      },
+      {
+        "icon": "brand:cplusplusbuilder",
+        "label": "C++"
+      },
+      {
+        "icon": "brand:c",
+        "label": "C"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Web designer"
+      },
+      {
+        "icon": "code",
+        "label": "Fullstack shitcode"
+      },
+      {
+        "icon": "palette",
+        "label": "Holy vibecoder"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:github",
+            "label": "and more"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [
+      "pixel-garden",
+      "tiny-weather",
+      "echo-bot",
+      "dotfiles"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last my life day",
+    "weekdays": "SKIBIDI",
+    "languages": "My vibecoded stack",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "How many days i spend",
+    "current": "Streak of videcoding",
+    "longest": "My longest vibecode days",
+    "days": "AI tokens"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "join",
+        "label": "ewinnery.co - best bio!!1",
+        "url": "https://ewinnery.co",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "My shi repos",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
+  }
+}
