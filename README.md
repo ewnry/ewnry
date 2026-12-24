@@ -10,7 +10,7 @@
 
 <a href="https://github.com/ewnry/angrplus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-angrplus-dark.svg"><img src="assets/project-angrplus-light.svg" width="49%" alt="angrplus"></picture></a>&nbsp;<a href="https://github.com/ewnry/scas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-scas-dark.svg"><img src="assets/project-scas-light.svg" width="49%" alt="scas"></picture></a>
 
-<a href="https://github.com/ewnry/ewnry"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ewnry-dark.svg"><img src="assets/project-ewnry-light.svg" width="49%" alt="ewnry"></picture></a>&nbsp;<a href="https://github.com/ewnry/svc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-svc-dark.svg"><img src="assets/project-svc-light.svg" width="49%" alt="svc"></picture></a>
+<a href="https://github.com/ewnry/rpc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rpc-dark.svg"><img src="assets/project-rpc-light.svg" width="49%" alt="rpc"></picture></a>&nbsp;<a href="https://github.com/ewnry/svc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-svc-dark.svg"><img src="assets/project-svc-light.svg" width="49%" alt="svc"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
