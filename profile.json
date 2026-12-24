@@ -136,15 +136,15 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "url": "https://t.me/ewinnery"
+      },
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/altwinnery"
       },
       {
         "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "url": "https://dsc.gg/ewco"
       }
     ],
     "variant": "chip",
